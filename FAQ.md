@@ -40,8 +40,8 @@ unclosed '(' opened at line 4: (val b ... (probably missing ')' before line 5)
 
 1.0 までは、マイナー版の間で言語が変わることがあります。予定は次のとおりです。
 
-- v0.8: CSV・表の集計や数値計算向けの FFI ラッパーと、pandas との比較
-- v0.9: `par_for` などの並列化、`Tensor<T>` と SIMD
+- v0.9: CSV・表の集計や数値計算向けの FFI ラッパーと、pandas との比較
+- v0.10: `par_for` などの並列化、`Tensor<T>` と SIMD
 - v1.0: NPU へのオフロード、バイナリ AST（`.tslb`）、仕様の凍結
 
 ## ファイルの拡張子は？
